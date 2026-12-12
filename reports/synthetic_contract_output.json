@@ -1,0 +1,9 @@
+{
+    "status": "PASSED",
+    "rows_processed": 200,
+    "required_columns_present": true,
+    "null_count_after_cleaning": 0,
+    "synthetic_t_stat": 0.0061,
+    "synthetic_p_value": 0.9951,
+    "synthetic_cohens_d": 0.0009
+}
